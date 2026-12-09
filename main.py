@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Write the cat's one-line review of its human's life choices.
+"""Write the cat's exact one-line review of its human's life choices.
 
 Deterministic entry for the make.fun bounty
 "Your Cat's One-Line Review of Your Life Choices"
