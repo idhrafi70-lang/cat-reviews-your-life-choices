@@ -18,9 +18,8 @@ import os
 import sys
 
 LINE = (
-    "My human pays extra for the sunny apartment, leaves before the sun "
-    "arrives, returns after it leaves, and calls that a promotion. "
-    "I get the warm floor."
+    "My human traded eight hours a day for a house he visits at night "
+    "and a car that takes him away from it. I kept the house."
 )
 
 DEFAULT_OUTPUT = "/output/entry.txt"
